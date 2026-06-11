@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechAssist - AI Tech Support Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-wrapper">
+            <header class="chat-header">
+                <div class="bot-info">
+                    <div class="bot-avatar">🤖</div>
+                    <div>
+                        <h2>TechAssist</h2>
+                        <p class="status"><span class="dot"></span> Online • Tech Support</p>
+                    </div>
+                </div>
+                <button id="clearBtn" title="Clear Chat">🗑️</button>
+            </header>
+
+            <main class="chat-box" id="chatBox">
+                <div class="welcome">
+                    <h3>Welcome to TechAssist</h3>
+                    <p>Ask me about programming, web development, AI, cybersecurity, hardware, or any tech topic</p>
+                    <div class="suggestions">
+                        <button class="sugg-btn" onclick="askSuggestion('What is JavaScript?')">What is JavaScript?</button>
+                        <button class="sugg-btn" onclick="askSuggestion('How does AI work?')">How does AI work?</button>
+                        <button class="sugg-btn" onclick="askSuggestion('Best laptop for coding?')">Best laptop for coding?</button>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="input-area">
+                <input type="text" id="userInput" placeholder="Ask a tech question..." autocomplete="off">
+                <button id="sendBtn">Send</button>
+            </footer>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
